@@ -211,6 +211,10 @@
   color: #e78284;
 }
 
+#tray {
+  padding: 0 10px;
+}
+
 /* --- Tooltip Styles --- */
 tooltip {
   background-color: #1a1b26;

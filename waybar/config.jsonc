@@ -6,12 +6,16 @@
   "modules-left": ["hyprland/workspaces", "hyprland/window"],
   "modules-center": ["clock"],
   "modules-right": [
+    "tray",
     "bluetooth",
     "network",
     "pulseaudio",
     "backlight",
     "battery"
   ],
+  "tray": {
+    "spacing": 20
+  },
   "hyprland/window": {
     "icon": true,
     "icon_size": 24
